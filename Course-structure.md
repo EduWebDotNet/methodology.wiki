@@ -35,13 +35,13 @@
 
 Основой репозитория являются модули. Каждый модуль представляет собой отдельную директорию.
 
-> TODO: Определиться со способом именования и упорядочивания директорий после [METH-6](https://github.com/EduWebDotNet/methodology/issues/6)
+> :basecamp: TODO: Определиться со способом именования и упорядочивания директорий после [METH-6](https://github.com/EduWebDotNet/methodology/issues/6)
 
 Директория состоит из набора [markdown](https://ru.wikipedia.org/wiki/Markdown) файлов с расширением `md`.
 
-> TODO: Определиться со способом именования и упорядочивания файлов после [METH-6](https://github.com/EduWebDotNet/methodology/issues/6)
+> :basecamp: TODO: Определиться со способом именования и упорядочивания файлов после [METH-6](https://github.com/EduWebDotNet/methodology/issues/6)
 
-> TODO: Определиться с кодировкой и BOM заголовком после [METH-6](https://github.com/EduWebDotNet/methodology/issues/6)
+> :basecamp: TODO: Определиться с кодировкой и BOM заголовком после [METH-6](https://github.com/EduWebDotNet/methodology/issues/6)
 
 #### Метаданные
 
